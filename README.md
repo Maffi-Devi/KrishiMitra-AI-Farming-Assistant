@@ -4,6 +4,8 @@
 
 **Crop recommendation, leaf-disease detection from a photo and a Hindi/English farming chatbot, running fully in the browser**
 
+<img src="images/demo.gif" alt="KrishiMitra demo: crop recommendation, leaf disease detection and the bilingual chatbot" width="880">
+
 [![Live demo](https://img.shields.io/badge/Live%20demo-Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://nitubhall-krishimitra.static.hf.space)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#architecture)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](#architecture)
@@ -14,8 +16,6 @@
 | Crop model | Leaf disease CNN | Chatbot |
 | :---: | :---: | :---: |
 | **99.5%** test accuracy | **91.1%** test accuracy | **28** intents, Hindi + English |
-
-<img src="images/demo.gif" alt="KrishiMitra demo: crop recommendation, leaf disease detection and the bilingual chatbot" width="860">
 
 </div>
 
