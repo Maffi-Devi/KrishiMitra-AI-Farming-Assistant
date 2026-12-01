@@ -1,12 +1,29 @@
+<div align="center">
+
 # KrishiMitra: AI Farming Assistant
 
-A farming assistant with three machine learning models: crop recommendation, leaf-disease detection from a photo, and a Hindi/English farming chatbot. Built by [Maffi Bhall](https://maffi-devi.github.io/) as the major project for NIELIT A-Level (IT), Artificial Intelligence specialisation.
+**Crop recommendation, leaf-disease detection from a photo and a Hindi/English farming chatbot, running fully in the browser**
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://nitubhall-krishimitra.static.hf.space)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#architecture)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](#architecture)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](#architecture)
+[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](#architecture)
+[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](#architecture)
+
+| Crop model | Leaf disease CNN | Chatbot |
+| :---: | :---: | :---: |
+| **99.5%** test accuracy | **91.1%** test accuracy | **28** intents, Hindi + English |
+
+<img src="images/demo.gif" alt="KrishiMitra demo: crop recommendation, leaf disease detection and the bilingual chatbot" width="860">
+
+</div>
+
+A farming assistant with three machine learning models. Built by [Maffi Bhall](https://maffi-devi.github.io/) as the major project for NIELIT A-Level (IT), Artificial Intelligence specialisation.
 
 **Live demo:** [nitubhall-krishimitra.static.hf.space](https://nitubhall-krishimitra.static.hf.space) (runs in any browser, nothing to install)
 
 > This repository is a project showcase: results, screenshots and design. The source code is private while the project is under academic evaluation.
-
-![KrishiMitra home page](images/app_home.jpg)
 
 ## What it does
 
