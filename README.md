@@ -4,7 +4,7 @@
 
 **Crop recommendation, leaf-disease detection from a photo and a Hindi/English farming chatbot, running fully in the browser**
 
-<img src="images/demo.gif" alt="KrishiMitra demo: crop recommendation, leaf disease detection and the bilingual chatbot" width="880">
+<p><img<img src="images/demo.gif" alt="KrishiMitra demo: crop recommendation, leaf disease detection and the bilingual chatbot" width="880"></p>
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://nitubhall-krishimitra.static.hf.space)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#architecture)
